@@ -1,0 +1,23 @@
+# ===== DATASETS (NEVER PUSH) =====
+Dataset/
+data/
+
+# ===== YOLO OUTPUTS =====
+runs/
+
+# ===== MODEL WEIGHTS =====
+*.pt
+
+# ===== GENERATED IMAGES =====
+*.jpg
+*.jpeg
+*.png
+
+# ===== PYTHON =====
+__pycache__/
+*.pyc
+
+# ===== VIRTUAL ENV =====
+.venv/
+env/
+ 
